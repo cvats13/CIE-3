@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #1877f2;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* POST CARD */
+.post-card {
+  width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.post-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.like-btn {
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.comment-btn {
+  background-color: #42b72a;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* LIKES */
+.likes span {
+  background: #e4e6eb;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: 5px;
+  display: inline-block;
+}
+
+/* COMMENTS */
+.comments p {
+  background: #f0f2f5;
+  padding: 8px;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 30px;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
